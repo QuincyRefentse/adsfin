@@ -1451,7 +1451,7 @@
                 console.log('💰 Donation Data:', donationData);
 
                 showToast(`✅ Thank you, ${name}! Your donation of R${selectedAmount} via ${selectedMethod.toUpperCase()} has been recorded.`);
-                form.reset();
+                form.reset(); 
 
                 document.querySelectorAll('.amount-option').forEach(b => b.classList.remove('active'));
                 document.querySelector('.amount-option[data-amount="500"]')?.classList.add('active');
